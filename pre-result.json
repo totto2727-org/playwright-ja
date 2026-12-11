@@ -397,7 +397,11 @@
     "v1.65.2-resolute-arm64",
     "v1.65.2-noble-arm64",
     "v1.65.2-jammy-arm64",
-    "v1.65.2-arm64"
+    "v1.65.2-arm64",
+    "v1.66.0-resolute-arm64",
+    "v1.66.0-noble-arm64",
+    "v1.66.0-jammy-arm64",
+    "v1.66.0-arm64"
   ],
   "amd64": [
     "v1.47.1-noble-amd64",
@@ -846,7 +850,11 @@
     "v1.65.2-resolute-amd64",
     "v1.65.2-noble-amd64",
     "v1.65.2-jammy-amd64",
-    "v1.65.2-amd64"
+    "v1.65.2-amd64",
+    "v1.66.0-resolute-amd64",
+    "v1.66.0-noble-amd64",
+    "v1.66.0-jammy-amd64",
+    "v1.66.0-amd64"
   ],
   "multi": [
     "v1.47.1",
@@ -1241,6 +1249,10 @@
     "v1.65.2",
     "v1.65.2-resolute",
     "v1.65.2-noble",
-    "v1.65.2-jammy"
+    "v1.65.2-jammy",
+    "v1.66.0",
+    "v1.66.0-resolute",
+    "v1.66.0-noble",
+    "v1.66.0-jammy"
   ]
 }
